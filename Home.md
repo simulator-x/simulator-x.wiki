@@ -1,5 +1,5 @@
 #Simulator X
-Simulator X is an evolutionary platform for software technology research in the area of intelligent RIS. The current architecture incorporates some well known abstractions and good practices as well as some interesting experimental features ([Latoschik, 2011](#REF_latoschik2011)):
+[Simulator X](http://hci.uni-wuerzburg.de/projects/simulator-x.html) is an evolutionary platform for software technology research in the area of intelligent RIS. The current architecture incorporates some well known abstractions and good practices as well as some interesting experimental features ([Latoschik, 2011](#REF_latoschik2011)):
 
 - Unified concurrency model based on actors.
 - Shared entity model using a distributed state.
@@ -16,6 +16,7 @@ Simulator X is an evolutionary platform for software technology research in the 
 		- [IntelliJ](#TOC_intellij)
 	- [Setting up the project](#TOC_settingUpTheProject)
 - [References](#TOC_references)
+- [Related publications](#TOC_relatedPublications)
 
 <a name="TOC_gettingStarted"></a>
 ## Getting started
@@ -28,7 +29,10 @@ This section describes how to setup a system to obtain, built and run Simulator 
 #### Git
 The Simulator X project is hosted at [GitHub](https://github.com) and can be accessed via the following project URL: [https://github.com/organizations/simulator-x](https://github.com/organizations/simulator-x)
 
-To obtain the source code you will likely need to setup the version control system (VCS) git on your system. See for example GitHub's [Getting Started](https://help.github.com/articles/set-up-git) for help.
+To obtain the source code you will need to setup the version control system (VCS) [Git](https://git-scm.com/) on your system. See for example GitHub's [Getting Started](https://help.github.com/articles/set-up-git) for help.
+
+Once Git is installed you can clone the repository with `git clone --recursive`.
+Alternativly you can use a GUI client like [SmartGit](http://www.syntevo.com/smartgit/).
 
 <a name="TOC_java"></a>
 #### Java
@@ -47,4 +51,21 @@ The repository of Simulator X obtained from GitHub contains a preconfigured Inte
 ## References
 
 <a name="REF_latoschik2011"></a>
-Latoschik, M. E., & Tramberend, H. (2011). Simulator X: A scalable and concurrent architecture for intelligent realtime interactive systems. In 2011 IEEE Virtual Reality Conference (pp. 171-174). IEEE. [http://dx.doi.org/10.1109/VR.2011.5759457](http://dx.doi.org/10.1109/VR.2011.5759457)
+Latoschik, M. E., & Tramberend, H. (2011, March). Simulator X: A scalable and concurrent architecture for intelligent realtime interactive systems. In *2011 IEEE Virtual Reality Conference* (pp. 171-174). IEEE. [http://dx.doi.org/10.1109/VR.2011.5759457](http://dx.doi.org/10.1109/VR.2011.5759457)
+
+<a name="TOC_relatedPublications"></a>
+## Related publications
+
+Rehfeld, S., & Latoschik, M. E. (2009). Parallelisierung von Traverser-Operationen in Datenflussnetzen. *Virtuelle und Erweiterte Realität, 6. Workshop of the GI VR & AR special interest group* (pp. 73-89). Shaker Verlag.
+
+Rehfeld, S., & Latoschik, M. E. (2010). A comparison of parallelization methods for data flow networks. In *Software Engineering and Architectures for Realtime Interactive Systems (SEARIS), proceedings of the IEEE Virtual Reality 2010 workshop*.
+
+Latoschik, M. E., & Tramberend, H. (2010, September). Short paper: engineering realtime interactive systems: coupling & cohesion of architecture mechanisms. In *Proceedings of the 16th Eurographics conference on Virtual Environments & Second Joint Virtual Reality* (pp. 25-28). Eurographics Association. [http://dx.doi.org/10.2312/EGVE/JVRC10/025-028](http://dx.doi.org/10.2312/EGVE/JVRC10/025-028)
+
+Lukas, L., Schwägerl, F., & Latoschik, M. E. (2010). Unifikationsbasierte Sprach-Gesten Fusion für Multimodale VR/AR-Schnittstellen. *Virtuelle und Erweiterte Realität, 7. Workshop of the GI special interest group VR/AR* (pp. 145-156). Shaker Verlag.
+
+Wiebusch, D., Latoschik, M. E., & Tramberend, H. (2010). Ein Konfigurierbares World-Interface zur Kopplung von KI-Methoden an Interaktive Echtzeitsysteme. *Virtuelle und Erweiterte Realität, 7. Workshop of the GI special interest group VR/AR* (pp. 47-58). Shaker Verlag.
+
+Fischbach, M., Wiebusch, D., Giebler-Schubert, A., Latoschik, M. E., Rehfeld, S., & Tramberend, H. (2011). SiXton's curse - Simulator X demonstration. In *2011 IEEE Virtual Reality Conference* (pp. 255-256). IEEE.[http://dx.doi.org/10.1109/VR.2011.5759495](http://dx.doi.org/10.1109/VR.2011.5759495)  
+
+Latoschik, M., & Tramberend, H. (2012, March). A scala-based actor-entity architecture for intelligent interactive simulations. *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 9-17). [http://dx.doi.org/10.1109/SEARIS.2012.6231175](http://dx.doi.org/10.1109/SEARIS.2012.6231175)
