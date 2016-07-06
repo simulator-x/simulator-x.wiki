@@ -88,6 +88,11 @@ After reopening IntelliJ you can test the setup by running Simulator X's basic e
 ![Run basic example application][intellij-run_basic_example]
 [intellij-run_basic_example]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-run_basic_example.png "Run basic example application"
 
+After choosing if you woud like to use the editor component you should see a ball bouncing on a rotating table.
+
+![Simulator X: Basic Example][simx-basic_example]
+[simx-basic_example]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/simx-basic_example.png "Simulator X: Basic Example"
+
 
 <a name="TOC_references"></a>
 ## References
