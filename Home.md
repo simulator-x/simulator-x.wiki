@@ -69,9 +69,9 @@ Latoschik, M., & Tramberend, H. (2012, March). A scala-based actor-entity archit
 
 Wiebusch, D., & Latoschik, M. E. (2012, March). Enhanced decoupling of components in intelligent realtime interactive systems using ontologies. In *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 43-51). IEEE.
 
-Fischbach, M., Treffs, C., Cyborra, D., Strehler, A., Wedler, T., Bruder, G., ... & Steinicke, F. (2012). A Mixed Reality Space for Tangible User Interaction. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 25-36). [http://dx.doi.org/10.2370/9783844038682](1http://dx.doi.org/0.2370/9783844038682)
+Fischbach, M., Treffs, C., Cyborra, D., Strehler, A., Wedler, T., Bruder, G., ... & Steinicke, F. (2012). A Mixed Reality Space for Tangible User Interaction. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 25-36). [http://dx.doi.org/10.2370/9783844038682](http://dx.doi.org/0.2370/9783844038682)
 
-Wiebusch, D., Fischbach, M., Strehler, A., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). Evaluation von Headtracking in interaktiven virtuellen Umgebungen auf Basis der Kinect. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 189-200). [http://dx.doi.org/10.2370/9783844038682](1http://dx.doi.org/0.2370/9783844038682)
+Wiebusch, D., Fischbach, M., Strehler, A., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). Evaluation von Headtracking in interaktiven virtuellen Umgebungen auf Basis der Kinect. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 189-200). [http://dx.doi.org/10.2370/9783844038682](http://dx.doi.org/0.2370/9783844038682)
 
 Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, September). Blending real and virtual worlds using self-reflection and fiducials. In *International Conference on Entertainment Computing* (pp. 465-468). Springer Berlin Heidelberg. [http://dx.doi.org/10.1007/978-3-642-33542-6_54](http://dx.doi.org/10.1007/978-3-642-33542-6_54)
 
