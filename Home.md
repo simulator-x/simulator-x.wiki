@@ -70,13 +70,24 @@ Now you need to refresh the SBT project (this might take a while).
 ![SBT refresh][intellij-sbt_refresh]
 [intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-sbt_refresh.png "SBT refresh"
 
-When the SBT project is refreshed the run configurations have to be changed. Therefor, open the Run/Debug Configurations dialog (*Run → Edit Configurations *), open the default configuration of Applications (*Defaults → Application*), remove *Make* as default behaviour before an application is launched and replace it with *Run SBT Action 'compile'*.
+When the SBT project is refreshed the run configurations have to be changed. Therefor, open the Run/Debug Configurations dialog (*Run → Edit Configurations*), open the default configuration of Applications (*Defaults → Application*), remove (**&#xff0d;**) *Make* as default behaviour before an application is launched and add (**&#65291;**) *Run SBT Action 'compile'* instead.
 
-![Run/Debug Configuration dialog: remove Make][intellij-sbt_refresh]
-[intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-remove_make.png "Run/Debug Configuration dialog: remove Make"
+![Run/Debug Configuration dialog: remove Make][intellij-remove_make]
+[intellij-remove_make]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-remove_make.png "Run/Debug Configuration dialog: remove Make"
 
-![Run/Debug Configuration dialog: add SBT Action][intellij-sbt_refresh]
-[intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-add_sbt_compile.png "Run/Debug Configuration dialog: add SBT Action"
+![Run/Debug Configuration dialog: add SBT Action][intellij-add_sbt_compile]
+[intellij-add_sbt_compile]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-add_sbt_compile.png "Run/Debug Configuration dialog: add SBT Action"
+
+If necessary, increase the maximum heap size (recommended) by adding `-Xmx2g` (2g equals two GB; modify it to your needs. See [Specifying Heap Size Values
+](https://docs.oracle.com/cd/E13222_01/wls/docs81/perform/JVMTuning.html#1109778) for more information) to *VM Options*.
+
+Now close IntelliJ and discard all changes in the runConfigurations directory made by IntelliJ by`git checkout -- .idea/runConfigurations/` or using SmartGit.
+
+After reopening IntelliJ you can test the setup by running Simulator X's basic example.
+
+![Run basic example application][intellij-run_basic_example]
+[intellij-run_basic_example]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-run_basic_example.png "Run basic example application"
+
 
 <a name="TOC_references"></a>
 ## References
