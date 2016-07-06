@@ -58,7 +58,7 @@ First you need to download the project files. Go to [Simulator X's project page]
 The files you downloaded contain a IntelliJ project. Open IntelliJ, select *Open Project* and choose the root folder of the files you just downloaded. The Simulator X project should load as a result, presenting you IntelliJ's default project view.
 
 ![IntelliJ's default project view][intellij-default]
-[intellij-default]: figures/intellij-default.png "IntelliJ's default project view"
+[intellij-default]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-default.png "IntelliJ's default project view"
 
 You may need to add your Java SDK in the project settings menu (*File → Project Structure → SDKs*) and set this SDK as project SDK (*Project Settings → Project*).
 
