@@ -62,6 +62,9 @@ The files you downloaded contain a IntelliJ project. Open IntelliJ, select *Open
 
 You may need to add your Java SDK in the project settings menu (*File → Project Structure → SDKs*) and set this SDK as project SDK (*Project Settings → Project*).
 
+![IntelliJ's project structure][intellij-project_structure]
+[intellij-project_structure]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-project_structure.png "IntelliJ's project structure"
+
 <a name="TOC_references"></a>
 ## References
 
