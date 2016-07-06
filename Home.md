@@ -38,11 +38,12 @@ Alternativly you can use a GUI client like [SmartGit](http://www.syntevo.com/sma
 #### Java
 Simulator X runs on the Java Virtual Machine (JVM). It is compatible with Oracles's Java 6 on all supported operating systems. In addition it is compatible with Oracles's Java 7 on Windows systems.
 
-To compile and run Simulator X you need the Java Development Kit (JDK) to be installed on you system and your _path_ environment to be configured to contain your JDK's _bin_ folder (_E.g. you should be able to execute `java` and `javac` in a terminal if your configuration is right._).
+To compile and run Simulator X you need the Java Development Kit (JDK) to be installed on you system and your *path* environment to be configured to contain your JDK's *bin* folder (*e.g. you should be able to execute `java` and `javac` in a terminal if your configuration is right
+*).
 
 <a name="TOC_intellij"></a>
 #### IntelliJ
-The repository of Simulator X obtained from GitHub contains a preconfigured IntelliJ project as a easy starting point for the development own applications. In order to use this configuration you need to install at least the free community version of JetBrain's IDE [IntelliJ IDEA](http://www.jetbrains.com/idea/index.html) as well as the plugins _SBT_ and _scala_ (see JetBrain's [plugin page](http://www.jetbrains.com/idea/plugins/index.html) for a how-to).
+The repository of Simulator X obtained from GitHub contains a preconfigured IntelliJ project as a easy starting point for the development own applications. In order to use this configuration you need to install at least the free community version of JetBrain's IDE [IntelliJ IDEA](http://www.jetbrains.com/idea/index.html) as well as the plugins *SBT* and *scala* (see JetBrain's [plugin page](http://www.jetbrains.com/idea/plugins/index.html) for a how-to).
 
 <a name="TOC_settingUpTheProject"></a>
 ### Setting up the project
@@ -66,6 +67,14 @@ Lukas, L., Schwägerl, F., & Latoschik, M. E. (2010). Unifikationsbasierte Sprac
 
 Wiebusch, D., Latoschik, M. E., & Tramberend, H. (2010). Ein Konfigurierbares World-Interface zur Kopplung von KI-Methoden an Interaktive Echtzeitsysteme. *Virtuelle und Erweiterte Realität, 7. Workshop of the GI special interest group VR/AR* (pp. 47-58). Shaker Verlag.
 
-Fischbach, M., Wiebusch, D., Giebler-Schubert, A., Latoschik, M. E., Rehfeld, S., & Tramberend, H. (2011). SiXton's curse - Simulator X demonstration. In *2011 IEEE Virtual Reality Conference* (pp. 255-256). IEEE.[http://dx.doi.org/10.1109/VR.2011.5759495](http://dx.doi.org/10.1109/VR.2011.5759495)  
+Fischbach, M., Wiebusch, D., Giebler-Schubert, A., Latoschik, M. E., Rehfeld, S., & Tramberend, H. (2011). SiXton's curse - Simulator X demonstration. In *2011 IEEE Virtual Reality Conference* (pp. 255-256). IEEE.[http://dx.doi.org/10.1109/VR.2011.5759495](http://dx.doi.org/10.1109/VR.2011.5759495)
 
 Latoschik, M., & Tramberend, H. (2012, March). A scala-based actor-entity architecture for intelligent interactive simulations. *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 9-17). [http://dx.doi.org/10.1109/SEARIS.2012.6231175](http://dx.doi.org/10.1109/SEARIS.2012.6231175)
+
+Fischbach, M., Treffs, C., Cyborra, D., Strehler, A., Wedler, T., Bruder, G., ... & Steinicke, F. (2012). A Mixed Reality Space for Tangible User Interaction. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 25-36).
+
+Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, September). Blending real and virtual worlds using self-reflection and fiducials. In *International Conference on Entertainment Computing* (pp. 465-468). Springer Berlin Heidelberg. [http://dx.doi.org/10.1007/978-3-642-33542-6_54](http://dx.doi.org/10.1007/978-3-642-33542-6_54)
+
+Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). smARTbox A Portable Setup for Intelligent Interactive Applications. *Mensch & Computer 2012 – Workshopband: interaktiv informiert–allgegenwärtig und allumfassend!?* (pp. 521-524). Oldenburg Verlag.
+
+Fischbach, M., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, March). smARTbox: out-of-the-box technologies for interactive art and exhibition. In *Proceedings of the 2012 Virtual Reality International Conference* (p. 19). ACM. [http://dx.doi.org/10.1145/2331714.2331737](http://dx.doi.org/10.1145/2331714.2331737)
