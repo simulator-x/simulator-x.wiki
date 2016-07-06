@@ -65,6 +65,19 @@ You may need to add your Java SDK in the project settings menu (*File → Projec
 ![IntelliJ's project structure][intellij-project_structure]
 [intellij-project_structure]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-project_structure.png "IntelliJ's project structure"
 
+Now you need to refresh the SBT project (this might take a while).
+
+![SBT refresh][intellij-sbt_refresh]
+[intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-sbt_refresh.png "SBT refresh"
+
+When the SBT project is refreshed the run configurations have to be changed. Therefor, open the Run/Debug Configurations dialog (*Run → Edit Configurations *), open the default configuration of Applications (*Defaults → Application*), remove *Make* as default behaviour before an application is launched and replace it with *Run SBT Action 'compile'*.
+
+![Run/Debug Configuration dialog: remove Make][intellij-sbt_refresh]
+[intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-remove_make.png "Run/Debug Configuration dialog: remove Make"
+
+![Run/Debug Configuration dialog: add SBT Action][intellij-sbt_refresh]
+[intellij-sbt_refresh]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/intellij-add_sbt_compile.png "Run/Debug Configuration dialog: add SBT Action"
+
 <a name="TOC_references"></a>
 ## References
 
