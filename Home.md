@@ -17,6 +17,11 @@
 	- [Setting up the project](#TOC_settingUpTheProject)
 - [References](#TOC_references)
 - [Related publications](#TOC_relatedPublications)
+   	- [2012](#TOC_pub2012)
+   	- [2011](#TOC_pub2011)
+   	- [2010](#TOC_pub2010)
+	- [2009](#TOC_pub2009)
+
 
 <a name="TOC_gettingStarted"></a>
 ## Getting started
@@ -57,7 +62,32 @@ Latoschik, M. E., & Tramberend, H. (2011, March). Simulator X: A scalable and co
 <a name="TOC_relatedPublications"></a>
 ## Related publications
 
-Rehfeld, S., & Latoschik, M. E. (2009). Parallelisierung von Traverser-Operationen in Datenflussnetzen. *Virtuelle und Erweiterte Realität, 6. Workshop of the GI VR & AR special interest group* (pp. 73-89). Shaker Verlag.
+<a name="TOC_pub2012"></a>
+### 2012
+
+Latoschik, M., & Tramberend, H. (2012, March). A scala-based actor-entity architecture for intelligent interactive simulations. *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 9-17). [http://dx.doi.org/10.1109/SEARIS.2012.6231175](http://dx.doi.org/10.1109/SEARIS.2012.6231175)
+
+Wiebusch, D., & Latoschik, M. E. (2012, March). Enhanced decoupling of components in intelligent realtime interactive systems using ontologies. In *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 43-51). IEEE.
+
+Fischbach, M., Treffs, C., Cyborra, D., Strehler, A., Wedler, T., Bruder, G., ... & Steinicke, F. (2012). A Mixed Reality Space for Tangible User Interaction. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 25-36). [http://dx.doi.org/10.2370/9783844038682](1http://dx.doi.org/0.2370/9783844038682)
+
+Wiebusch, D., Fischbach, M., Strehler, A., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). Evaluation von Headtracking in interaktiven virtuellen Umgebungen auf Basis der Kinect. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 189-200). [http://dx.doi.org/10.2370/9783844038682](1http://dx.doi.org/0.2370/9783844038682)
+
+Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, September). Blending real and virtual worlds using self-reflection and fiducials. In *International Conference on Entertainment Computing* (pp. 465-468). Springer Berlin Heidelberg. [http://dx.doi.org/10.1007/978-3-642-33542-6_54](http://dx.doi.org/10.1007/978-3-642-33542-6_54)
+
+Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). smARTbox A Portable Setup for Intelligent Interactive Applications. *Mensch & Computer 2012 – Workshopband: interaktiv informiert–allgegenwärtig und allumfassend!?* (pp. 521-524). Oldenburg Verlag.
+
+Fischbach, M., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, March). smARTbox: out-of-the-box technologies for interactive art and exhibition. In *Proceedings of the 2012 Virtual Reality International Conference* (p. 19). ACM. [http://dx.doi.org/10.1145/2331714.2331737](http://dx.doi.org/10.1145/2331714.2331737)
+
+Wiebusch, D., Fischbach, M., Latoschik, M. E., & Tramberend, H. (2012, December). Evaluating scala, actors, & ontologies for intelligent realtime interactive systems. In *Proceedings of the 18th ACM symposium on Virtual reality software and technology* (pp. 153-160). ACM. [http://dx.doi.org/10.1145/2407336.2407365](http://dx.doi.org/10.1145/2407336.2407365)
+
+<a name="TOC_pub2011"></a>
+### 2011
+
+Fischbach, M., Wiebusch, D., Giebler-Schubert, A., Latoschik, M. E., Rehfeld, S., & Tramberend, H. (2011). SiXton's curse - Simulator X demonstration. In *2011 IEEE Virtual Reality Conference* (pp. 255-256). IEEE.[http://dx.doi.org/10.1109/VR.2011.5759495](http://dx.doi.org/10.1109/VR.2011.5759495)
+
+<a name="TOC_pub2010"></a>
+### 2010
 
 Rehfeld, S., & Latoschik, M. E. (2010). A comparison of parallelization methods for data flow networks. In *Software Engineering and Architectures for Realtime Interactive Systems (SEARIS), proceedings of the IEEE Virtual Reality 2010 workshop*.
 
@@ -67,14 +97,10 @@ Lukas, L., Schwägerl, F., & Latoschik, M. E. (2010). Unifikationsbasierte Sprac
 
 Wiebusch, D., Latoschik, M. E., & Tramberend, H. (2010). Ein Konfigurierbares World-Interface zur Kopplung von KI-Methoden an Interaktive Echtzeitsysteme. *Virtuelle und Erweiterte Realität, 7. Workshop of the GI special interest group VR/AR* (pp. 47-58). Shaker Verlag.
 
-Fischbach, M., Wiebusch, D., Giebler-Schubert, A., Latoschik, M. E., Rehfeld, S., & Tramberend, H. (2011). SiXton's curse - Simulator X demonstration. In *2011 IEEE Virtual Reality Conference* (pp. 255-256). IEEE.[http://dx.doi.org/10.1109/VR.2011.5759495](http://dx.doi.org/10.1109/VR.2011.5759495)
+<a name="TOC_pub2009"></a>
+### 2009
 
-Latoschik, M., & Tramberend, H. (2012, March). A scala-based actor-entity architecture for intelligent interactive simulations. *2012 5th Workshop on Software Engineering and Architectures for Realtime Interactive Systems (SEARIS)* (pp. 9-17). [http://dx.doi.org/10.1109/SEARIS.2012.6231175](http://dx.doi.org/10.1109/SEARIS.2012.6231175)
+Rehfeld, S., & Latoschik, M. E. (2009). Parallelisierung von Traverser-Operationen in Datenflussnetzen. *Virtuelle und Erweiterte Realität, 6. Workshop of the GI VR & AR special interest group* (pp. 73-89). Shaker Verlag.
 
-Fischbach, M., Treffs, C., Cyborra, D., Strehler, A., Wedler, T., Bruder, G., ... & Steinicke, F. (2012). A Mixed Reality Space for Tangible User Interaction. In *Proceedings of the GI Workshop on Virtual and Augmented Reality (GI VR/AR)* (pp. 25-36).
 
-Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, September). Blending real and virtual worlds using self-reflection and fiducials. In *International Conference on Entertainment Computing* (pp. 465-468). Springer Berlin Heidelberg. [http://dx.doi.org/10.1007/978-3-642-33542-6_54](http://dx.doi.org/10.1007/978-3-642-33542-6_54)
 
-Fischbach, M., Wiebusch, D., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012). smARTbox A Portable Setup for Intelligent Interactive Applications. *Mensch & Computer 2012 – Workshopband: interaktiv informiert–allgegenwärtig und allumfassend!?* (pp. 521-524). Oldenburg Verlag.
-
-Fischbach, M., Latoschik, M. E., Bruder, G., & Steinicke, F. (2012, March). smARTbox: out-of-the-box technologies for interactive art and exhibition. In *Proceedings of the 2012 Virtual Reality International Conference* (p. 19). ACM. [http://dx.doi.org/10.1145/2331714.2331737](http://dx.doi.org/10.1145/2331714.2331737)
