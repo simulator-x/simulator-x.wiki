@@ -53,6 +53,15 @@ The repository of Simulator X obtained from GitHub contains a preconfigured Inte
 <a name="TOC_settingUpTheProject"></a>
 ### Setting up the project
 
+First you need to download the project files. Go to [Simulator X's project page](https://github.com/organizations/simulator-x) and obtain the files via one of GitHub's download alternatives. Store them at a nice place at your system (*Hint: Choosing a path containing no whitespaces or special characters prevents errors in some cases. In general any valid path should be fine.*)
+
+The files you downloaded contain a IntelliJ project. Open IntelliJ, select *Open Project* and choose the root folder of the files you just downloaded. The Simulator X project should load as a result, presenting you IntelliJ's default project view.
+
+![IntelliJ's default project view][intellij-default]
+[intellij-default]: figures/intellij-default.png "IntelliJ's default project view"
+
+You may need to add your Java SDK in the project settings menu (*File → Project Structure → SDKs*) and set this SDK as project SDK (*Project Settings → Project*).
+
 <a name="TOC_references"></a>
 ## References
 
