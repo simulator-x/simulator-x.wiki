@@ -46,10 +46,9 @@ Alternativly you can use a GUI client like [SmartGit](http://www.syntevo.com/sma
 
 <a name="TOC_java"></a>
 #### Java
-Simulator X runs on the Java Virtual Machine (JVM). It is compatible with Oracles's Java 6 on all supported operating systems. In addition it is compatible with Oracles's Java 7 on Windows systems.
+Simulator X runs on the Java Virtual Machine (JVM). It is compatible with Oracles's Java 8 on all supported operating systems.
 
-To compile and run Simulator X you need the Java Development Kit (JDK) to be installed on you system and your *path* environment to be configured to contain your JDK's *bin* folder (*e.g. you should be able to execute `java` and `javac` in a terminal if your configuration is right
-*).
+To compile and run Simulator X you need the [Java Development Kit](http://www.oracle.com/technetwork/java/javase/overview/index.html) (JDK) to be installed on you system and your *path* environment to be configured to contain your JDK's *bin* folder (*e.g. you should be able to execute `java` and `javac` in a terminal if your configuration is right*).
 
 <a name="TOC_intellij"></a>
 #### IntelliJ
