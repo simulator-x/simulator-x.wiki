@@ -17,6 +17,8 @@ For more information about Simulator X and its concepts visit [http://www.hci.un
 		- [Java](#TOC_java)
 		- [IntelliJ](#TOC_intellij)
 	- [Setting up the project](#TOC_settingUpTheProject)
+- [Components](#TOC_components)
+	- [Ontology](#TOC_ontology)
 - [References](#TOC_references)
 - [Related publications](#TOC_relatedPublications)
    	- [2015](#TOC_pub2015)
@@ -97,6 +99,15 @@ After choosing wheather to use the editor component you should see a ball bounci
 ![Simulator X: Basic Example][simx-basic_example]
 [simx-basic_example]: https://raw.githubusercontent.com/wiki/simulator-x/simulator-x/figures/simx-basic_example.png "Simulator X: Basic Example"
 
+<a name="TOC_components"></a>
+## Components
+
+Components are documented in seperate wikis (see specific component below).
+
+<a name="TOC_ontology"></a>
+### Ontology
+
+For further documentation have a look at the [Ontology Wiki](https://github.com/simulator-x/ontologygen/wiki)
 
 <a name="TOC_references"></a>
 ## References
